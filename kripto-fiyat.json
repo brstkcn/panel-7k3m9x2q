@@ -1,70 +1,70 @@
 ﻿{
-    "updated":  "2026-12-19 15:46:59",
+    "updated":  "2026-12-19 19:41:57",
     "usdtry":  51.365,
     "bitfinex":  [
                      {
                          "coin":  "ETH",
-                         "usd":  1564.8,
-                         "changePct24h":  4.4
+                         "usd":  1548.8,
+                         "changePct24h":  3.11
                      },
                      {
                          "coin":  "BTC",
-                         "usd":  47381,
-                         "changePct24h":  4.34
+                         "usd":  47045,
+                         "changePct24h":  2.63
                      },
                      {
                          "coin":  "USDT",
                          "usd":  1.0003,
-                         "changePct24h":  0.03
+                         "changePct24h":  0
                      },
                      {
                          "coin":  "SOL",
-                         "usd":  60.39,
-                         "changePct24h":  7.3
+                         "usd":  59.906,
+                         "changePct24h":  3.36
                      }
                  ],
     "btcturk":  [
                     {
                         "pair":  "BTCTRY",
-                        "last":  2414167,
-                        "changePct24h":  4.8
+                        "last":  2408810,
+                        "changePct24h":  3.14
                     },
                     {
                         "pair":  "ETHTRY",
-                        "last":  79741,
-                        "changePct24h":  5.45
+                        "last":  79225,
+                        "changePct24h":  3.22
                     },
                     {
                         "pair":  "USDTTRY",
-                        "last":  50.995,
-                        "changePct24h":  -0.38
+                        "last":  51.152,
+                        "changePct24h":  0.08
                     },
                     {
                         "pair":  "BTCUSDT",
-                        "last":  47388,
-                        "changePct24h":  5.33
+                        "last":  47052,
+                        "changePct24h":  2.89
                     },
                     {
                         "pair":  "ETHUSDT",
-                        "last":  1565.7,
-                        "changePct24h":  5.84
+                        "last":  1548.5,
+                        "changePct24h":  2.97
                     },
                     {
                         "pair":  "SOLTRY",
-                        "last":  3077.18,
-                        "changePct24h":  7.25
+                        "last":  3069.05,
+                        "changePct24h":  3.7
                     },
                     {
                         "pair":  "SOLUSDT",
-                        "last":  60.62,
-                        "changePct24h":  8.06
+                        "last":  59.87,
+                        "changePct24h":  3.22
                     }
                 ],
     "portfolio":  {
-                      "degerUSD":  3523.29,
-                      "degerTRY":  180973.79,
-                      "cipadanPct":  -7.01,
-                      "gunlukPct":  4.08
+                      "degerUSD":  3493.79,
+                      "degerTRY":  179458.52,
+                      "cipadanPct":  -7.79,
+                      "gunlukPct":  2.67
                   },
     "errors":  [
 
